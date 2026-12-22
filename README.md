@@ -13,7 +13,7 @@ Performance analysis:
     python run.py --target 1000000 --out data/run_1m
     python run.py --target 4000000 --out data/run_4m
 
-## Design choices (explain these in the report)
+## Design choices 
 - Whole users are sampled (min. 20 ratings), so histories stay complete.
 - One per-user 80/20 split and the same evaluation users for all four models.
 - Relevant item for ranking metrics: test rating >= 7.
