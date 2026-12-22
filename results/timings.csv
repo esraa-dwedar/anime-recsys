@@ -4,11 +4,11 @@ run_16m,Content-based,151.7,16033554
 run_16m,Popularity,41.7,16033554
 run_16m,prepare,150.7,16033554
 run_16m,ALS,218.0,16033554
-run_1m,Item-based CF,92.7,988894
-run_1m,Content-based,200.0,988894
-run_1m,Popularity,22.2,988894
-run_1m,prepare,586.8,988894
-run_1m,ALS,83.2,988894
+run_1m,Item-based CF,45.2,1040256
+run_1m,Content-based,123.8,1040256
+run_1m,Popularity,10.8,1040256
+run_1m,prepare,76.0,1040256
+run_1m,ALS,47.1,1040256
 run_2m,Item-based CF,88.4,1959270
 run_2m,Content-based,184.6,1959270
 run_2m,Popularity,32.1,1959270
