@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: bundle validation
+ok 1 - bundle validation
+  ---
+  duration_ms: 3.71429
+  type: 'test'
+  ...
+# Subtest: Popularity filter and exclude
+ok 2 - Popularity filter and exclude
+  ---
+  duration_ms: 1.279384
+  type: 'test'
+  ...
+# Subtest: Item CF filter and exclude
+ok 3 - Item CF filter and exclude
+  ---
+  duration_ms: 1.454477
+  type: 'test'
+  ...
+# Subtest: ALS filter and exclude
+ok 4 - ALS filter and exclude
+  ---
+  duration_ms: 0.806258
+  type: 'test'
+  ...
+# Subtest: Content filter and exclude
+ok 5 - Content filter and exclude
+  ---
+  duration_ms: 0.261692
+  type: 'test'
+  ...
+# Subtest: content cosine
+ok 6 - content cosine
+  ---
+  duration_ms: 0.844719
+  type: 'test'
+  ...
+# Subtest: ALS analytic ridge
+ok 7 - ALS analytic ridge
+  ---
+  duration_ms: 0.366871
+  type: 'test'
+  ...
+# Subtest: cold start and input validation
+ok 8 - cold start and input validation
+  ---
+  duration_ms: 0.451128
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 225.962323

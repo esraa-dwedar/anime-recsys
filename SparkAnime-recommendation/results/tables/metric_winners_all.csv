@@ -1,0 +1,47 @@
+metric,direction,winners,value
+catalog_coverage,higher,Item CF,0.36603221083455345
+common_mae,lower,Content,0.9974830936111783
+common_rmse,lower,Content,1.3018828314156872
+f1@10,higher,Popularity,0.21656809477169656
+f1@20,higher,Popularity,0.22853446685560552
+f1@5,higher,Popularity,0.20478910476611598
+fit_seconds,lower,Popularity,0.9160507919998508
+hit_rate@10,higher,Popularity,0.8295
+hit_rate@20,higher,Popularity,0.9065
+hit_rate@5,higher,Popularity,0.7425
+intra_list_diversity,higher,ALS,0.8719601354772682
+list_fill@10,higher,Popularity | Item CF | ALS | Content,1.0
+list_fill@20,higher,Popularity | Item CF | ALS | Content,1.0
+list_fill@5,higher,Popularity | Item CF | ALS | Content,1.0
+mae,lower,Content,1.0013665058037455
+map@10,higher,Popularity,0.24936873015872985
+map@20,higher,Popularity,0.2522060625498729
+map@5,higher,Popularity,0.28836388888888925
+mean_distinct_genres,higher,Popularity,22.1785
+mrr@10,higher,Popularity,0.5327031746031761
+mrr@20,higher,Popularity,0.5380898798355084
+mrr@5,higher,Popularity,0.5212916666666688
+native_candidate_coverage@10,higher,Content,0.9738212407534494
+native_candidate_coverage@20,higher,Content,0.9738212407534513
+native_candidate_coverage@5,higher,Content,0.9738212407534494
+native_mae,lower,Content,1.0013339859351171
+native_rating_coverage,higher,Content,0.9999205033822197
+native_rmse,lower,Content,1.3134535457921248
+native_topk_coverage@10,higher,Popularity | ALS,1.0
+native_topk_coverage@20,higher,Popularity | ALS,1.0
+native_topk_coverage@5,higher,Popularity | ALS,1.0
+ndcg@10,higher,Popularity,0.37387704900407953
+ndcg@20,higher,Popularity,0.4132089329815693
+ndcg@5,higher,Popularity,0.38312128091898223
+novelty,higher,Content,15.295780878657295
+precision@10,higher,Popularity,0.24670000000000114
+precision@20,higher,Popularity,0.2023249999999999
+precision@5,higher,Popularity,0.31820000000000004
+ranking_score_seconds,lower,Popularity,3.2518167609998727
+rating_score_seconds,lower,Popularity,2.806840068000156
+recall@10,higher,Popularity,0.32528044633920605
+recall@20,higher,Popularity,0.4919124172349924
+recall@5,higher,Popularity,0.22930312769080263
+rmse,lower,Content,1.3135011517083488
+tail_share,higher,Content,0.61345
+unique_items,higher,Item CF,4500

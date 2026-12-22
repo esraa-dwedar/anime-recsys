@@ -1,0 +1,5 @@
+model,tail_threshold,tail_share,mean_popularity
+Popularity,466.0,0.3267,3687.7768
+Item CF,466.0,0.43075,2338.80985
+ALS,466.0,0.42955,2943.8601
+Content,466.0,0.61345,1389.1347

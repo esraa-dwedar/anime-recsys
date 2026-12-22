@@ -1,0 +1,102 @@
+[
+  {
+    "phase": "P00",
+    "status": "executed",
+    "cores": 4,
+    "ram_gb": 31.346603393554688
+  },
+  {
+    "phase": "P01",
+    "status": "executed",
+    "raw_records": 7813737
+  },
+  {
+    "phase": "P02",
+    "status": "executed",
+    "clean_records": 6337232,
+    "profile_records": 6337232
+  },
+  {
+    "phase": "P03",
+    "status": "executed"
+  },
+  {
+    "phase": "P04",
+    "status": "executed"
+  },
+  {
+    "phase": "P05",
+    "status": "executed"
+  },
+  {
+    "phase": "P10",
+    "status": "executed"
+  },
+  {
+    "phase": "P11",
+    "status": "executed",
+    "trials": 27,
+    "failed": 0
+  },
+  {
+    "phase": "P06",
+    "status": "executed",
+    "model": "Popularity"
+  },
+  {
+    "phase": "P07",
+    "status": "executed",
+    "model": "Item CF"
+  },
+  {
+    "phase": "P08",
+    "status": "executed",
+    "model": "ALS"
+  },
+  {
+    "phase": "P09",
+    "status": "executed",
+    "model": "Content"
+  },
+  {
+    "phase": "P12",
+    "status": "executed",
+    "common_native_n": 821051
+  },
+  {
+    "phase": "P13",
+    "status": "executed",
+    "failed": 0
+  },
+  {
+    "phase": "P14",
+    "status": "executed"
+  },
+  {
+    "phase": "P15",
+    "status": "executed"
+  },
+  {
+    "phase": "P16",
+    "status": "executed",
+    "passed": 32,
+    "failed": 0
+  },
+  {
+    "phase": "P17",
+    "status": "executed",
+    "dashboard_test": "source_compiled"
+  },
+  {
+    "phase": "P18",
+    "status": "generated_local_files",
+    "github_publication": "manual",
+    "individual_commits": "manual"
+  },
+  {
+    "phase": "P19",
+    "status": "generated_drafts",
+    "presentation": "outline_only",
+    "manual_finalization": true
+  }
+]

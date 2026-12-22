@@ -1,0 +1,3 @@
+import {getBundle} from '../../../lib/bundle.mjs';
+export const runtime='nodejs';export const dynamic='force-dynamic';
+export async function GET(req){try{const b=await getBundle();const q=new URL(req.url).searchParams.get('q')?.toLowerCase().trim()||'';const items=q?b.items.filter(x=>x.name.toLowerCase().includes(q)).sort((a,c)=>c.count-a.count).slice(0,20).map(({id,name,type,genres})=>({id,name,type,genres})):[];return Response.json({items,genres:[...new Set(b.items.flatMap(x=>x.genres))].sort(),types:[...new Set(b.items.map(x=>x.type))].sort(),size:b.items.length,profile:b.profile,metrics:b.metrics,created:b.created});}catch{return Response.json({error:'Model bundle missing. Run the notebook export cell and copy data/model_bundle.json.'},{status:503});}}

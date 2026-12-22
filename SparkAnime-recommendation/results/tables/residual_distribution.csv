@@ -1,0 +1,146 @@
+model,bin,count
+Popularity,6.5,1436
+Popularity,7.0,862
+Popularity,7.5,364
+Popularity,4.0,11568
+Popularity,4.5,6020
+Popularity,-0.5,175862
+Popularity,9.0,209
+Popularity,-4.0,1268
+Popularity,3.0,29117
+Popularity,-1.5,116988
+Popularity,-7.0,31
+Popularity,1.0,121317
+Popularity,-5.0,392
+Popularity,5.5,2769
+Popularity,-1.0,112646
+Popularity,0.5,178108
+Popularity,3.5,15904
+Popularity,-6.5,8
+Popularity,0.0,150185
+Popularity,-3.0,12228
+Popularity,-4.5,653
+Popularity,2.0,65710
+Popularity,6.0,1986
+Popularity,-5.5,35
+Popularity,1.5,102481
+Popularity,-6.0,90
+Popularity,2.5,43338
+Popularity,-9.0,6
+Popularity,8.5,40
+Popularity,-3.5,2471
+Popularity,5.0,4671
+Popularity,-2.0,53406
+Popularity,-2.5,32831
+Popularity,8.0,325
+Popularity,-8.0,11
+Item CF,6.5,1254
+Item CF,-8.0,29
+Item CF,7.0,791
+Item CF,4.0,12064
+Item CF,7.5,258
+Item CF,-0.5,169152
+Item CF,4.5,5260
+Item CF,9.0,262
+Item CF,-4.0,2000
+Item CF,3.0,31082
+Item CF,-1.5,74070
+Item CF,-7.0,70
+Item CF,1.0,143775
+Item CF,-5.0,718
+Item CF,5.5,2324
+Item CF,-1.0,119026
+Item CF,0.5,167211
+Item CF,3.5,14036
+Item CF,-6.5,20
+Item CF,0.0,213216
+Item CF,-3.0,9434
+Item CF,-4.5,883
+Item CF,2.0,73781
+Item CF,6.0,1775
+Item CF,-5.5,69
+Item CF,1.5,94260
+Item CF,-6.0,189
+Item CF,2.5,39029
+Item CF,-9.0,31
+Item CF,8.5,60
+Item CF,-3.5,2654
+Item CF,5.0,4575
+Item CF,-2.0,36841
+Item CF,-2.5,24793
+Item CF,8.0,343
+Item CF,-7.5,1
+ALS,6.5,709
+ALS,-8.0,8183
+ALS,7.0,55
+ALS,4.0,1561
+ALS,7.5,24
+ALS,-0.5,187680
+ALS,4.5,2342
+ALS,9.0,3
+ALS,-4.0,20733
+ALS,-1.5,160019
+ALS,3.0,4454
+ALS,-7.0,12920
+ALS,1.0,43256
+ALS,-5.0,14053
+ALS,5.5,1169
+ALS,-1.0,165983
+ALS,0.5,108187
+ALS,3.5,5590
+ALS,-6.5,6622
+ALS,0.0,119381
+ALS,-3.0,45180
+ALS,-4.5,14262
+ALS,2.0,13453
+ALS,6.0,220
+ALS,-5.5,9273
+ALS,1.5,42401
+ALS,-6.0,13957
+ALS,-8.5,941
+ALS,2.5,16611
+ALS,-9.0,4236
+ALS,-3.5,28697
+ALS,-7.5,3772
+ALS,5.0,588
+ALS,-2.0,105707
+ALS,-2.5,83089
+ALS,8.0,22
+ALS,8.5,3
+Content,6.5,407
+Content,-8.0,4
+Content,7.0,211
+Content,4.0,4190
+Content,7.5,96
+Content,-0.5,210709
+Content,4.5,2653
+Content,9.0,3
+Content,-4.0,1002
+Content,-1.5,124436
+Content,3.0,11707
+Content,-7.0,8
+Content,1.0,105610
+Content,-5.0,90
+Content,5.5,1148
+Content,-1.0,176168
+Content,0.5,154933
+Content,3.5,7055
+Content,-6.5,4
+Content,-3.0,12457
+Content,0.0,197705
+Content,-4.5,305
+Content,2.0,36349
+Content,6.0,765
+Content,-5.5,25
+Content,1.5,62694
+Content,-6.0,17
+Content,2.5,20598
+Content,8.5,21
+Content,-3.5,3458
+Content,5.0,1716
+Content,-2.0,73875
+Content,-2.5,34864
+Content,8.0,46
+Content,-8.5,1
+Content,-9.0,5
+Content,-7.5,1

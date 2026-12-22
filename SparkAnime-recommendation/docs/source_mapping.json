@@ -1,0 +1,189 @@
+{
+  "source_notebook_name": "animespark(2)(1).ipynb",
+  "source_sha256": "3dad4c31fae60009d6cfd6853fb791f466fe9544dc9da7ae739a77c86f4a42f3",
+  "source_version": "V2, before requested V3 changes",
+  "cells": [
+    {
+      "notebook_cell_index": 2,
+      "script": "src/pipeline/p00_environment.py",
+      "source_sha256": "9b97e6b728aabaf55a4acb82fc8b90f54e9956674d5c2eb6e82ae6c7b72084c7",
+      "packaged_sha256": "3396a8e3a7573ef4a84263b921b7887124c4327a0f7b9362b19fb50a5c48ff14",
+      "change": "Portable environment configuration only"
+    },
+    {
+      "notebook_cell_index": 4,
+      "script": "src/pipeline/p01_ingestion.py",
+      "source_sha256": "2bfeb89cf5d74fd291a6b0cabd6ec81ddaaf6c8b897d4402404851d984498af9",
+      "packaged_sha256": "ff76574557aa82647c6d9017c952158db271163e9cee3bf71fa6149c726247cd",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 6,
+      "script": "src/pipeline/p02_preprocessing.py",
+      "source_sha256": "4d3acd7cae0460fe6b38998097b18fdc51288b0d933b03b144f27a4f6b9755c8",
+      "packaged_sha256": "19e7d5f50ba40648d960000ef847901ac198907e53a72e833c030ac731aa8660",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 8,
+      "script": "src/pipeline/p03_parquet.py",
+      "source_sha256": "8ff688cb19cdd729162454873b1942b38a6c8eb56d8505758e4a18eaf65c2452",
+      "packaged_sha256": "a265fe0daf950899abefdf8d3eeaa4a69ffa53c681943a1c327360b58bb5ee34",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 10,
+      "script": "src/pipeline/p04_eda.py",
+      "source_sha256": "9f0c594b159f99ac78b98a222a7b5353895e6800098ee2c2e9b7f3296ae41c77",
+      "packaged_sha256": "b131a69b3692c2f8de09846e061a766ab69f13ff29ae9b6a4cc85f4199a664b1",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 12,
+      "script": "src/pipeline/p05_split.py",
+      "source_sha256": "d74284377b219203ac8124c4e1e563608020dec74f67fa89cab64e67cb53b349",
+      "packaged_sha256": "0e4e638493832c0381c07c0a3e31398d00a4c2831012f3f5bf7afeee23c6dc7f",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 14,
+      "script": "src/pipeline/p05b_visualization.py",
+      "source_sha256": "716a59cdf8f07dc0687c788e4512a1cbcfaee492a186cac42b14a12a364082af",
+      "packaged_sha256": "716a59cdf8f07dc0687c788e4512a1cbcfaee492a186cac42b14a12a364082af",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 16,
+      "script": "src/models/p06_popularity.py",
+      "source_sha256": "fc1e0e7062d8a98024d32f1d7ee6d3cc1fe21cf3f9a9fdba053826ddcbe4a021",
+      "packaged_sha256": "262825ede4be5650ea19726d408be58d5f071284f8e23fc1d05962b90e706ad8",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 18,
+      "script": "src/models/p07_collaborative_filtering.py",
+      "source_sha256": "e52a21f109bb849985c2cfe00048333eee6cd320fff93516d761f34faa6943cb",
+      "packaged_sha256": "6ad5233eb5c70957fe5c731619777b6d9db8cb0ebc7009bed82c0ce24181c3bc",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 20,
+      "script": "src/models/p08_als.py",
+      "source_sha256": "8d9d0ecbeda35f3c30de36ea02faab8770268a042e6452f2dcc1dd5c356e0221",
+      "packaged_sha256": "e418b49de3a83ccfb868f4c918291fa491cd60e154a5115118b3ad66a148fd70",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 22,
+      "script": "src/models/p09_content.py",
+      "source_sha256": "71e320cfe8052d38ef7c8d77f6788c3f3df5da7ce9fcff279a62213bba9c92f2",
+      "packaged_sha256": "fe06cb29f9b0fc29a3bcbb74fc6a26ffcd270501df598294ecddd91168726d88",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 24,
+      "script": "src/evaluation/p10_metrics.py",
+      "source_sha256": "8922204852ba76474d19dd2994ba3be10cae4e34da94248e61d8888e24d6da2e",
+      "packaged_sha256": "85aa7ee9ad9dc19d044600ec0758121c5bfa7fffc896ef547ad455316fc02d2e",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 26,
+      "script": "src/experiments/p11_tuning.py",
+      "source_sha256": "5b6355b3c73506ed998b26a1ebcc70832c9d1fd1a1a363c2e8e2fc07f0c81bc3",
+      "packaged_sha256": "966ff7d1d4b901137408f5aa57b10d1695889bdd15c2c5fc6072f00acbe66a36",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 28,
+      "script": "src/evaluation/p12_final_comparison.py",
+      "source_sha256": "78fcf0579301b2dc8e45015b649a76896ba572e51d1cc02f46c2ae3c992212e2",
+      "packaged_sha256": "7d8a64437119751248de55e70edc0d402ee0ddeba4d651a41da2ce735d61999a",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 30,
+      "script": "src/experiments/p13_scalability.py",
+      "source_sha256": "b3774dfb06312552771ca6bbbe6a0f98fce7f84a9fda450c2bd7b31ce8f6e9b3",
+      "packaged_sha256": "d285b6a3934d5d4af2ba607287ee0cfbe3502d3a88a4406db0f0a1d141374af7",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 32,
+      "script": "src/experiments/p14_cold_start.py",
+      "source_sha256": "58e37cc2d06f0bbee86617f201a58e2ca9d0976618dd357dd00f981bc1576401",
+      "packaged_sha256": "b2f754a959b6acb442f344442c866be684bad7f1c55b272298a3eb8e4e48e35d",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 34,
+      "script": "src/experiments/p15_quality.py",
+      "source_sha256": "807035a1be486920235c9a88bc9a22e057794fde3ecf644fb6688f38c3c8a00f",
+      "packaged_sha256": "0caddd97fabcf5baa70def3456ff3e9e28648af495ff44b9d57b5301d03f0978",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 36,
+      "script": "src/experiments/p15b_learning_curves.py",
+      "source_sha256": "dcee7dfc5108fcaa80d4cc83fb88cbb37d6aafdaed8b83a67f056a252b4956ad",
+      "packaged_sha256": "dcee7dfc5108fcaa80d4cc83fb88cbb37d6aafdaed8b83a67f056a252b4956ad",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 38,
+      "script": "src/evaluation/p15c_extended_comparison.py",
+      "source_sha256": "804faaa567c723740d07bf1c430a3c11de37251195f94d01903b2dd3839f05b4",
+      "packaged_sha256": "804faaa567c723740d07bf1c430a3c11de37251195f94d01903b2dd3839f05b4",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 40,
+      "script": "src/evaluation/p16_verification.py",
+      "source_sha256": "db25c4ffa22a0816e41839b208c66c809139e0b76425633e98eb60bbdb8ce5bb",
+      "packaged_sha256": "ce59dd85584bbcf4c3aa82e57be70b2487defd74fae79c63c391476f31b3980f",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 42,
+      "script": "src/serving/p17_streamlit.py",
+      "source_sha256": "7182b3acca6ffbfd0ced192330d9a58dbdc6990c09f79f9b2f4b290b1e7a8488",
+      "packaged_sha256": "37a8ddaa4ae3ea6e5de15250ed610b8e32177beb46ab50ff1bea7dfb1d093f69",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 44,
+      "script": "src/serving/p17b_nextjs.py",
+      "source_sha256": "d3842f9e0f0ec91cf66694f41c6cd4fab339e68832494896e673125d37770d1d",
+      "packaged_sha256": "d3842f9e0f0ec91cf66694f41c6cd4fab339e68832494896e673125d37770d1d",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 46,
+      "script": "src/reporting/p18_documentation.py",
+      "source_sha256": "470cf08603bc81688daefccd72e934b8c87ce43184d92798e31c9e373f83d079",
+      "packaged_sha256": "470cf08603bc81688daefccd72e934b8c87ce43184d92798e31c9e373f83d079",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 48,
+      "script": "src/reporting/p19_report.py",
+      "source_sha256": "c397c6336d8d7c19ffbb56ab408504c3a86b52681b85937a96cbe8bbe0f206a5",
+      "packaged_sha256": "706be509edd55562ad17d36e61700cc4c5546c86779036244d148681df39fe80",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 50,
+      "script": "src/reporting/p20_export_pipeline.py",
+      "source_sha256": "89f692ea49613b2414c6ee65e0fac4c48df914cb85abaac5cbaa2d89b0249b68",
+      "packaged_sha256": "89f692ea49613b2414c6ee65e0fac4c48df914cb85abaac5cbaa2d89b0249b68",
+      "change": "Original code; terminal newline normalized if needed"
+    },
+    {
+      "notebook_cell_index": 51,
+      "script": "src/reporting/p21_submission_archive.py",
+      "source_sha256": "5e0b189af986c8455c7e5dbc7f0f50c78b1b321fbe0cf3a4dff6a9a6ebbd7e4f",
+      "packaged_sha256": "8c9cbfee8bdd089a4ca56e72db801b16898a61cf53845d2eb241aff066495971",
+      "change": "Original code; terminal newline normalized if needed"
+    }
+  ]
+}

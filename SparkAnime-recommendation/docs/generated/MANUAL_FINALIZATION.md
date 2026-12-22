@@ -1,0 +1,7 @@
+- [ ] Confirm dataset license/terms and course execution platform approval.
+- [ ] Review failed tuning/benchmark rows and pipeline tests.
+- [ ] Add team interpretation of results; verify all claims.
+- [ ] Capture actual Streamlit screenshots and add to report/slides.
+- [ ] Add team members and contribution records; push authentic individual commits.
+- [ ] Print final report and submit presentation file.
+- [ ] Rehearse live pipeline and ensure everyone understands all parts.

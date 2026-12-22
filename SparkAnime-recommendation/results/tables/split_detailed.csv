@@ -1,0 +1,4 @@
+split,records,users,items
+test,1245336,66351,3372
+train,4095994,69600,7497
+validation,995902,64256,3701

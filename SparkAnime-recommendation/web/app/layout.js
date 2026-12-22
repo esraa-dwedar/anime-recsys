@@ -1,0 +1,1 @@
+import './globals.css';export const metadata={title:'AnimeSpark | Find your next anime',description:'A Spark-trained recommendation laboratory'};export default function Layout({children}){return <html lang="en"><body>{children}</body></html>}

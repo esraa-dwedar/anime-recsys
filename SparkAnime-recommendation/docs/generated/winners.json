@@ -1,0 +1,7 @@
+{
+  "rmse": "Content",
+  "mae": "Content",
+  "precision": "Popularity",
+  "recall": "Popularity",
+  "ndcg": "Popularity"
+}

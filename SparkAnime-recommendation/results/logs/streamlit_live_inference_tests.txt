@@ -1,0 +1,16 @@
+test_all_models_and_node_parity (__main__.ActualExportTests.test_all_models_and_node_parity) ... Popularity personalized PASS
+Item CF personalized PASS
+ALS personalized PASS
+Content personalized PASS
+Popularity filtered cold-start PASS
+Item CF filtered cold-start PASS
+ALS filtered cold-start PASS
+Content filtered cold-start PASS
+ok
+test_bad_rating (__main__.ActualExportTests.test_bad_rating) ... ok
+test_native_scores (__main__.ActualExportTests.test_native_scores) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.191s
+
+OK

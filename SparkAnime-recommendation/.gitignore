@@ -1,0 +1,24 @@
+# Data and regenerated experiment artifacts
+/data/
+/runs/
+/animespark_v2/
+*.zip
+# Do not publish user-level tables or learned data until dataset terms are verified.
+/web/data/model_bundle.json
+/results/tables/dashboard_recommendations.csv
+/results/tables/user_activity_top20.csv
+/results/tables/user_activity_bottom20.csv
+/results/tables/user_activity.csv
+# Local environment and build files
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.next/
+.vercel/
+.DS_Store
+.ipynb_checkpoints/
+*.ipynb

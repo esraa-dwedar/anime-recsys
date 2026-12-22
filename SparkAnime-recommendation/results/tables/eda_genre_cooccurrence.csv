@@ -1,0 +1,145 @@
+genre1,genre2,count
+comedy,comedy,4645
+comedy,action,858
+comedy,adventure,916
+comedy,fantasy,869
+comedy,sci-fi,633
+comedy,drama,449
+comedy,shounen,939
+comedy,kids,562
+comedy,romance,769
+comedy,slice of life,699
+comedy,school,758
+comedy,hentai,50
+action,comedy,858
+action,action,2845
+action,adventure,891
+action,fantasy,705
+action,sci-fi,1034
+action,drama,475
+action,shounen,786
+action,kids,124
+action,romance,243
+action,slice of life,27
+action,school,198
+action,hentai,40
+adventure,comedy,916
+adventure,action,891
+adventure,adventure,2348
+adventure,fantasy,951
+adventure,sci-fi,649
+adventure,drama,394
+adventure,shounen,700
+adventure,kids,429
+adventure,romance,221
+adventure,slice of life,64
+adventure,school,41
+adventure,hentai,15
+fantasy,comedy,869
+fantasy,action,705
+fantasy,adventure,951
+fantasy,fantasy,2309
+fantasy,sci-fi,233
+fantasy,drama,320
+fantasy,shounen,407
+fantasy,kids,523
+fantasy,romance,277
+fantasy,slice of life,96
+fantasy,school,115
+fantasy,hentai,66
+sci-fi,comedy,633
+sci-fi,action,1034
+sci-fi,adventure,649
+sci-fi,fantasy,233
+sci-fi,sci-fi,2070
+sci-fi,drama,424
+sci-fi,shounen,475
+sci-fi,kids,93
+sci-fi,romance,246
+sci-fi,slice of life,61
+sci-fi,school,96
+sci-fi,hentai,30
+drama,comedy,449
+drama,action,475
+drama,adventure,394
+drama,fantasy,320
+drama,sci-fi,424
+drama,drama,2016
+drama,shounen,234
+drama,kids,204
+drama,romance,547
+drama,slice of life,286
+drama,school,192
+drama,hentai,27
+shounen,comedy,939
+shounen,action,786
+shounen,adventure,700
+shounen,fantasy,407
+shounen,sci-fi,475
+shounen,drama,234
+shounen,shounen,1711
+shounen,kids,100
+shounen,romance,185
+shounen,slice of life,79
+shounen,school,238
+shounen,hentai,0
+kids,comedy,562
+kids,action,124
+kids,adventure,429
+kids,fantasy,523
+kids,sci-fi,93
+kids,drama,204
+kids,shounen,100
+kids,kids,1609
+kids,romance,22
+kids,slice of life,125
+kids,school,54
+kids,hentai,0
+romance,comedy,769
+romance,action,243
+romance,adventure,221
+romance,fantasy,277
+romance,sci-fi,246
+romance,drama,547
+romance,shounen,185
+romance,kids,22
+romance,romance,1464
+romance,slice of life,204
+romance,school,400
+romance,hentai,42
+slice of life,comedy,699
+slice of life,action,27
+slice of life,adventure,64
+slice of life,fantasy,96
+slice of life,sci-fi,61
+slice of life,drama,286
+slice of life,shounen,79
+slice of life,kids,125
+slice of life,romance,204
+slice of life,slice of life,1220
+slice of life,school,311
+slice of life,hentai,1
+school,comedy,758
+school,action,198
+school,adventure,41
+school,fantasy,115
+school,sci-fi,96
+school,drama,192
+school,shounen,238
+school,kids,54
+school,romance,400
+school,slice of life,311
+school,school,1220
+school,hentai,49
+hentai,comedy,50
+hentai,action,40
+hentai,adventure,15
+hentai,fantasy,66
+hentai,sci-fi,30
+hentai,drama,27
+hentai,shounen,0
+hentai,kids,0
+hentai,romance,42
+hentai,slice of life,1
+hentai,school,49
+hentai,hentai,1141
