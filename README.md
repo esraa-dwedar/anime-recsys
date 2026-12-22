@@ -5,13 +5,16 @@ Data: Kaggle "Anime Recommendation Database 2020" (hernan4444). Put
 Needs Java 11 or 17.
 
     pip install -r requirements.txt
-    python run.py                     # about 2M sampled ratings
+    python run.py                     # 1M,2M,4M,16M,30M sampled ratings
     streamlit run app.py
 
 Performance analysis:
 
     python run.py --target 1000000 --out data/run_1m
+    python run.py --target 2000000 --out data/run_2m
     python run.py --target 4000000 --out data/run_4m
+    python run.py --target 16000000 --out data/run_16m
+    python run.py --target 30000000 --out data/run_30m
 
 ## Design choices 
 - Whole users are sampled (min. 20 ratings), so histories stay complete.
