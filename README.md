@@ -1,20 +1,47 @@
 # Anime recommender (PySpark)
 
-Data: Kaggle "Anime Recommendation Database 2020" (hernan4444). Put
-`rating_complete.csv`, `anime.csv`, `anime_with_synopsis.csv` in `data/raw/`.
-Needs Java 11 or 17.
+Four recommenders (popularity, item-based CF, ALS, content-based) compared on the
+Kaggle "Anime Recommendation Database 2020" (hernan4444).
 
-    pip install -r requirements.txt
-    python run.py                     # 1M,2M,4M,16M,30M sampled ratings
+## Setup
+
+1. Install Python and Java 17 (newer Java versions fail with Spark 3.5).
+2. Install the packages: `pip install -r requirements.txt`
+3. Put `rating_complete.csv`, `anime.csv` and `anime_with_synopsis.csv` in `data/`.
+
+### Windows only
+
+- Put `winutils.exe` and `hadoop.dll` (Hadoop 3.3) in `C:\hadoop\bin`. We used the
+  unofficial https://github.com/cdarlint/winutils repository.
+- In PowerShell, before running:
+
+      $env:HADOOP_HOME = "C:\hadoop"
+      $env:Path = "C:\hadoop\bin;$env:Path"
+      $env:PYSPARK_PYTHON = python -c "import sys; print(sys.executable)"
+      $env:PYSPARK_DRIVER_PYTHON = $env:PYSPARK_PYTHON
+
+- Spark needs a lot of temporary space. If drive C: is nearly full, set
+  `$env:TEMP` and `$env:TMP` to a folder on another drive.
+
+## Run
+
+Main run (about 2M sampled ratings):
+
+    python run.py --raw data --target 2000000 --out data/run_2m
     streamlit run app.py
 
-Performance analysis:
+## Performance analysis
 
-    python run.py --target 1000000 --out data/run_1m
-    python run.py --target 2000000 --out data/run_2m
-    python run.py --target 4000000 --out data/run_4m
-    python run.py --target 16000000 --out data/run_16m
-    python run.py --target 30000000 --out data/run_30m
+Each size is a separate run:
+
+    python run.py --raw data --target 1050000 --out data/run_1m
+    python run.py --raw data --target 4000000 --out data/run_4m
+    python run.py --raw data --target 16000000 --out data/run_16m
+    python run.py --raw data --target 30000000 --out data/run_30m
+
+Export all finished runs to CSV files in `results/`:
+
+    python export.py
 
 ## Design choices 
 - Whole users are sampled (min. 20 ratings), so histories stay complete.
