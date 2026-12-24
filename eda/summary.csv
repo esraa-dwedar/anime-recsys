@@ -1,6 +1,0 @@
-run,user_id_median,user_id_mean,user_id_max,user_id_under_50_pct,anime_id_median,anime_id_mean,anime_id_max,anime_id_under_50_pct,top10pct_anime_share_pct
-run_16m,139,213.1,8524,15.8,73,1060.7,49620,45.4,73.9
-run_1m,139,210.5,5594,15.7,12,88.4,3299,71.5,67.7
-run_2m,139,211.2,5594,15.9,17,153.2,6158,65.9,69.8
-run_30m,139,213.0,12727,15.8,125,1946.2,92786,39.0,74.5
-run_4m,141,213.9,8180,15.9,28,292.9,12312,58.0,71.1

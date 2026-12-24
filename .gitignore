@@ -1,2 +1,14 @@
-data/
-__pycache__/
+website/models/model_bundle.json
+website/models/*.tmp
+**/__pycache__/
+*.pyc
+.venv/
+.env
+*.zip
+# User-level demo tables: keep in local archive unless redistribution is approved.
+results/tables/dashboard_recommendations.csv
+results/tables/user_activity_top20.csv
+results/tables/user_activity_bottom20.csv
+results/tables/dashboard_recommendations.csv
+results/tables/user_activity_bottom20.csv
+results/tables/user_activity_top20.csv
