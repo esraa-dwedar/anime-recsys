@@ -1,0 +1,36 @@
+test_cold_start (test_real_bundle.RealBundleTests.test_cold_start) ... ok
+test_filters (test_real_bundle.RealBundleTests.test_filters) ... ok
+test_personalized (test_real_bundle.RealBundleTests.test_personalized) ... ok
+test_all_models_filters (test_recommender.Tests.test_all_models_filters) ... ok
+test_als_ridge (test_recommender.Tests.test_als_ridge) ... ok
+test_bad_rating (test_recommender.Tests.test_bad_rating) ... ok
+test_bayes (test_recommender.Tests.test_bayes) ... ok
+test_coldstart (test_recommender.Tests.test_coldstart) ... ok
+test_content_negative (test_recommender.Tests.test_content_negative) ... ok
+test_content_positive (test_recommender.Tests.test_content_positive) ... ok
+test_content_unseen_feature (test_recommender.Tests.test_content_unseen_feature) ... ok
+test_implicit (test_recommender.Tests.test_implicit) ... ok
+test_missing_factor (test_recommender.Tests.test_missing_factor) ... ok
+test_positive_count (test_recommender.Tests.test_positive_count) ... ok
+test_residual_cf (test_recommender.Tests.test_residual_cf) ... ok
+test_run_identity (test_recommender.Tests.test_run_identity) ... ok
+test_version_rejection (test_recommender.Tests.test_version_rejection) ... ok
+test_wrong_zip (test_recommender.Tests.test_wrong_zip) ... ok
+test_zip_import (test_recommender.Tests.test_zip_import) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 4.751s
+
+OK
+Popularity: cold-start passed
+Item CF: cold-start passed
+ALS: cold-start passed
+Content: cold-start passed
+Popularity: genre, format, episode and rating filters passed
+Item CF: genre, format, episode and rating filters passed
+ALS: genre, format, episode and rating filters passed
+Content: genre, format, episode and rating filters passed
+Popularity: personalized, 10 native; first: Gintama°
+Item CF: personalized, 10 native; first: Hokuto no Ken
+ALS: personalized, 10 native; first: You Shoumei Bijutsukan Line
+Content: personalized, 10 native; first: Sword Art Online II

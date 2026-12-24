@@ -1,0 +1,5 @@
+model,selected_rating_trial,selected_ranking_trial,selected_rmse,selected_ndcg,best_individual_ndcg,best_individual_ndcg_trial,best_individual_rmse,best_individual_rmse_trial,config
+Popularity,1,1,1.5428563827470843,0.33972072200499404,0.33972072200499404,1,1.5428563827470843,0,"{""prior"": 20, ""strategy"": ""bayesian"", ""support"": 5}"
+Item CF,20,20,1.3161438867114923,0.18117177533411885,0.1886071185901921,18,1.3161438867114923,20,"{""active_neighbors"": 10, ""cap"": 100, ""neighbors"": 100, ""shrinkage"": 10.0, ""similarity"": ""interaction_cosine"", ""support"": 10}"
+ALS,3,3,1.2983964162691577,0.24758281225426132,0.24758281225426132,3,1.2981236526275477,1,"{""alpha"": 10.0, ""feedback"": ""explicit"", ""iterations"": 20, ""rank"": 50, ""rank_feedback"": ""explicit"", ""rank_iterations"": 20, ""reg"": 0.1}"
+Content,0,0,1.2809175849073473,0.18476641959623324,0.18476641959623324,0,1.2809175849073473,0,"{""dim"": 256, ""episode_weight"": 0.5, ""features"": ""combined"", ""genre_weight"": 2.0, ""negative_weight"": 0.5, ""type_weight"": 1.0, ""weight"": ""rating""}"

@@ -1,0 +1,77 @@
+{
+  "profile": "full",
+  "configs": {
+    "Popularity": {
+      "prior": 20,
+      "strategy": "bayesian",
+      "support": 5
+    },
+    "Item CF": {
+      "active_neighbors": 10,
+      "cap": 100,
+      "neighbors": 100,
+      "shrinkage": 10.0,
+      "similarity": "interaction_cosine",
+      "support": 10
+    },
+    "ALS": {
+      "alpha": 10.0,
+      "feedback": "explicit",
+      "iterations": 20,
+      "rank": 50,
+      "rank_feedback": "explicit",
+      "rank_iterations": 20,
+      "reg": 0.1
+    },
+    "Content": {
+      "dim": 256,
+      "episode_weight": 0.5,
+      "features": "combined",
+      "genre_weight": 2.0,
+      "negative_weight": 0.5,
+      "type_weight": 1.0,
+      "weight": "rating"
+    }
+  },
+  "counts": {
+    "catalog_items": 12294,
+    "trained_popularity_items": 8768,
+    "cf_items": 4467,
+    "content_items": 12294,
+    "als_items": 8768
+  },
+  "metrics": [
+    {
+      "model": "Popularity",
+      "rmse": 1.5187933281447374,
+      "mae": 1.1627115213423593,
+      "precision": 0.24670000000000114,
+      "recall": 0.32528044633920605,
+      "ndcg": 0.37387704900407953
+    },
+    {
+      "model": "Item CF",
+      "rmse": 1.258799378291896,
+      "mae": 0.9395886283421472,
+      "precision": 0.15029999999999974,
+      "recall": 0.1877455409097352,
+      "ndcg": 0.20055290444397902
+    },
+    {
+      "model": "ALS",
+      "rmse": 1.2572157274515097,
+      "mae": 0.9467587485885027,
+      "precision": 0.1783500000000007,
+      "recall": 0.23896167452212627,
+      "ndcg": 0.24784349388606966
+    },
+    {
+      "model": "Content",
+      "rmse": 1.2508173836825673,
+      "mae": 0.9416721478512211,
+      "precision": 0.14724999999999977,
+      "recall": 0.19772676813911416,
+      "ndcg": 0.22283140085144437
+    }
+  ]
+}

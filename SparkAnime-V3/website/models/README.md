@@ -1,0 +1,1 @@
+The actual trained V3 model is installed in `model_bundle.json`. The app validates its configuration, counts and measured metrics against `expected_run.json`. Use `python import_model.py <matching-export.zip>` only to restore or replace it.

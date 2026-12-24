@@ -1,0 +1,4 @@
+table,format,write_seconds,bytes
+ratings_raw,Parquet,5.549477766000024,17800614
+anime_raw,Parquet,0.3376222349999978,422744
+ratings_clean,Parquet,2.9512410659999944,33953878

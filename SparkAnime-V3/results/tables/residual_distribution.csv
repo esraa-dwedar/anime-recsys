@@ -1,0 +1,138 @@
+model,bin,count
+Popularity,6.5,1797
+Popularity,7.0,679
+Popularity,4.0,5701
+Popularity,7.5,143
+Popularity,4.5,5691
+Popularity,-0.5,198144
+Popularity,-4.0,76
+Popularity,3.0,16235
+Popularity,-1.5,137556
+Popularity,1.0,99896
+Popularity,5.5,2973
+Popularity,-1.0,113132
+Popularity,0.5,188842
+Popularity,3.5,14371
+Popularity,0.0,144558
+Popularity,-3.0,5785
+Popularity,-4.5,4
+Popularity,2.0,40781
+Popularity,6.0,1292
+Popularity,1.5,94290
+Popularity,2.5,40465
+Popularity,-3.5,1111
+Popularity,5.0,2346
+Popularity,-2.0,72905
+Popularity,-2.5,56535
+Popularity,8.0,6
+Popularity,-5.0,22
+Item CF,6.5,425
+Item CF,-8.0,6
+Item CF,7.0,242
+Item CF,4.0,4226
+Item CF,7.5,130
+Item CF,-0.5,220162
+Item CF,4.5,2511
+Item CF,-4.0,742
+Item CF,3.0,12368
+Item CF,-1.5,103060
+Item CF,1.0,115941
+Item CF,-5.0,126
+Item CF,5.5,1049
+Item CF,-1.0,166824
+Item CF,0.5,170292
+Item CF,3.5,6848
+Item CF,-6.5,18
+Item CF,0.0,228946
+Item CF,-3.0,6915
+Item CF,-4.5,238
+Item CF,2.0,38834
+Item CF,6.0,729
+Item CF,-5.5,49
+Item CF,1.5,66683
+Item CF,-6.0,45
+Item CF,2.5,21187
+Item CF,-9.0,4
+Item CF,8.5,23
+Item CF,-3.5,2219
+Item CF,-7.5,6
+Item CF,5.0,1767
+Item CF,-2.0,51731
+Item CF,-2.5,20934
+Item CF,8.0,40
+Item CF,-8.5,3
+Item CF,-7.0,10
+Item CF,9.0,3
+ALS,6.5,405
+ALS,7.0,233
+ALS,4.0,3991
+ALS,7.5,110
+ALS,-0.5,219721
+ALS,4.5,2489
+ALS,9.0,2
+ALS,-4.0,656
+ALS,-1.5,112303
+ALS,3.0,11730
+ALS,1.0,111543
+ALS,-5.0,73
+ALS,5.5,1045
+ALS,-1.0,175602
+ALS,0.5,167062
+ALS,3.5,6699
+ALS,0.0,216607
+ALS,-3.0,7400
+ALS,-4.5,215
+ALS,2.0,37197
+ALS,6.0,711
+ALS,-5.5,25
+ALS,1.5,65971
+ALS,-6.0,15
+ALS,2.5,20581
+ALS,8.5,22
+ALS,-3.5,2287
+ALS,-7.5,4
+ALS,5.0,1655
+ALS,-2.0,56379
+ALS,-2.5,22554
+ALS,8.0,36
+ALS,-7.0,4
+ALS,-6.5,7
+ALS,-8.5,1
+ALS,-8.0,1
+Content,6.5,352
+Content,-8.0,3
+Content,7.0,176
+Content,4.0,3963
+Content,7.5,98
+Content,-0.5,217857
+Content,4.5,2460
+Content,9.0,9
+Content,-4.0,574
+Content,3.0,11758
+Content,-1.5,109231
+Content,-7.0,5
+Content,1.0,113700
+Content,-5.0,71
+Content,5.5,970
+Content,-1.0,172065
+Content,0.5,168503
+Content,3.5,6526
+Content,-6.5,5
+Content,-3.0,7146
+Content,0.0,221704
+Content,-4.5,194
+Content,2.0,37669
+Content,6.0,654
+Content,-5.5,21
+Content,1.5,66803
+Content,-6.0,10
+Content,2.5,20609
+Content,8.5,20
+Content,-3.5,2113
+Content,5.0,1589
+Content,-2.0,56029
+Content,-2.5,22390
+Content,8.0,49
+Content,-8.5,3
+Content,-7.5,6
+Content,-9.0,1

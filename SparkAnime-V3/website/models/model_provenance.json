@@ -1,0 +1,7 @@
+{
+  "source": "AnimeSpark_V3_full_nextjs.zip",
+  "member": "data/model_bundle.json",
+  "sha256": "f62439afa4856abd701f9baf1f08d907a20af1f8e9a1f754fa1b7b69b31b1859",
+  "bytes": 23651735,
+  "validation": "Matched V3 configuration, catalog counts and measured metrics; real-bundle inference tests passed."
+}

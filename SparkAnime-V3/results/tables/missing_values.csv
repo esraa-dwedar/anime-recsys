@@ -1,0 +1,11 @@
+table,column,missing
+ratings,user_id,0
+ratings,anime_id,0
+ratings,rating,0
+anime,anime_id,0
+anime,name,0
+anime,genre,62
+anime,type,25
+anime,episodes,0
+anime,published_rating,230
+anime,members,0

@@ -1,0 +1,7 @@
+{
+  "rmse": "Content",
+  "mae": "Item CF",
+  "precision": "Popularity",
+  "recall": "Popularity",
+  "ndcg": "Popularity"
+}

@@ -1,0 +1,2 @@
+records,users,rated_items,metadata_rows,ratings_path,metadata_path,rating_csv_bytes,anime_csv_bytes
+7813737,73515,11200,12294,/kaggle/input/datasets/CooperUnion/anime-recommendations-database/rating.csv,/kaggle/input/datasets/CooperUnion/anime-recommendations-database/anime.csv,111404899,936463

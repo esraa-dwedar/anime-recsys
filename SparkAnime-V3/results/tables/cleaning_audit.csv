@@ -1,0 +1,7 @@
+step,records,removed_from_previous
+raw,7813737,0
+valid_ids,7813737,0
+valid_ratings_including_minus1,7813737,0
+explicit_only,6337241,1476496
+deduplicated_explicit,6337234,7
+metadata_matched_explicit,6337232,2

@@ -1,0 +1,1 @@
+Run streamlit run dashboard/app.py locally. Capture Overview, Model comparison, Personalized recommendations and Scalability screenshots; add them to report before printing. No screenshots are fabricated.

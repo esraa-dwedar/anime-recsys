@@ -1,0 +1,9 @@
+model,segment,relevant_items,micro_recall
+Popularity,head,4455,0.43793490460157125
+Popularity,long_tail_or_unseen,19359,0.154088537631076
+Item CF,head,4455,0.2868686868686869
+Item CF,long_tail_or_unseen,19359,0.08926080892608089
+ALS,head,4455,0.3468013468013468
+ALS,long_tail_or_unseen,19359,0.10444754377808771
+Content,head,4455,0.12121212121212122
+Content,long_tail_or_unseen,19359,0.12423162353427346

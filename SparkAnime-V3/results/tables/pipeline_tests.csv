@@ -1,0 +1,33 @@
+test,status
+input schema,pass
+split total,pass
+split disjoint,pass
+metric fixture,pass
+Popularity schema,pass
+Popularity no seen items,pass
+Popularity unique recommendations,pass
+Popularity bounded rating,pass
+Popularity full held-out rating coverage,pass
+Popularity model reload,pass
+Popularity unknown IDs fallback,pass
+Item CF schema,pass
+Item CF no seen items,pass
+Item CF unique recommendations,pass
+Item CF bounded rating,pass
+Item CF full held-out rating coverage,pass
+Item CF model reload,pass
+Item CF unknown IDs fallback,pass
+ALS schema,pass
+ALS no seen items,pass
+ALS unique recommendations,pass
+ALS bounded rating,pass
+ALS full held-out rating coverage,pass
+ALS model reload,pass
+ALS unknown IDs fallback,pass
+Content schema,pass
+Content no seen items,pass
+Content unique recommendations,pass
+Content bounded rating,pass
+Content full held-out rating coverage,pass
+Content model reload,pass
+Content unknown IDs fallback,pass

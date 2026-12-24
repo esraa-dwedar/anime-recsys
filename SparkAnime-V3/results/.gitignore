@@ -1,0 +1,6 @@
+data/
+models/
+checkpoints/
+*.zip
+.env
+__pycache__/

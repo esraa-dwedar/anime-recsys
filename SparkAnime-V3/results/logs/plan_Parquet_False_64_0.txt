@@ -1,0 +1,17 @@
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 1
+   +- *(2) HashAggregate(keys=[anime_id#99377], functions=[count(1), avg(rating#99378)], output=[anime_id#99377, n#99380L, mean#99381])
+      +- AQEShuffleRead coalesced
+         +- ShuffleQueryStage 0
+            +- Exchange hashpartitioning(anime_id#99377, 64), ENSURE_REQUIREMENTS, [plan_id=464127]
+               +- *(1) HashAggregate(keys=[anime_id#99377], functions=[partial_count(1), partial_avg(rating#99378)], output=[anime_id#99377, count#99390L, sum#99391, count#99392L])
+                  +- *(1) Filter ((isnotnull(rating#99378) AND (rating#99378 >= 1.0)) AND (rating#99378 <= 10.0))
+                     +- *(1) ColumnarToRow
+                        +- FileScan parquet [anime_id#99377,rating#99378] Batched: true, DataFilters: [isnotnull(rating#99378), (rating#99378 >= 1.0), (rating#99378 <= 10.0)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/kaggle/working/animespark_v3/full/data/ratings_raw], PartitionFilters: [], PushedFilters: [IsNotNull(rating), GreaterThanOrEqual(rating,1.0), LessThanOrEqual(rating,10.0)], ReadSchema: struct<anime_id:int,rating:double>
++- == Initial Plan ==
+   HashAggregate(keys=[anime_id#99377], functions=[count(1), avg(rating#99378)], output=[anime_id#99377, n#99380L, mean#99381])
+   +- Exchange hashpartitioning(anime_id#99377, 64), ENSURE_REQUIREMENTS, [plan_id=464109]
+      +- HashAggregate(keys=[anime_id#99377], functions=[partial_count(1), partial_avg(rating#99378)], output=[anime_id#99377, count#99390L, sum#99391, count#99392L])
+         +- Filter ((isnotnull(rating#99378) AND (rating#99378 >= 1.0)) AND (rating#99378 <= 10.0))
+            +- FileScan parquet [anime_id#99377,rating#99378] Batched: true, DataFilters: [isnotnull(rating#99378), (rating#99378 >= 1.0), (rating#99378 <= 10.0)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/kaggle/working/animespark_v3/full/data/ratings_raw], PartitionFilters: [], PushedFilters: [IsNotNull(rating), GreaterThanOrEqual(rating,1.0), LessThanOrEqual(rating,10.0)], ReadSchema: struct<anime_id:int,rating:double>

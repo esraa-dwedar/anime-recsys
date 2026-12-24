@@ -1,0 +1,6 @@
+models/model_bundle.json
+models/*.tmp
+.venv/
+__pycache__/
+*.pyc
+.env

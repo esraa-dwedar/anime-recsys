@@ -1,0 +1,23 @@
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 2
+   +- *(2) HashAggregate(keys=[anime_id#99614], functions=[count(1), avg(rating#99615)], output=[anime_id#99614, n#99714L, mean#99715])
+      +- AQEShuffleRead coalesced
+         +- ShuffleQueryStage 1
+            +- Exchange hashpartitioning(anime_id#99614, 64), ENSURE_REQUIREMENTS, [plan_id=464409]
+               +- *(1) HashAggregate(keys=[anime_id#99614], functions=[partial_count(1), partial_avg(rating#99615)], output=[anime_id#99614, count#99769L, sum#99770, count#99771L])
+                  +- TableCacheQueryStage 0
+                     +- InMemoryTableScan [anime_id#99614, rating#99615]
+                           +- InMemoryRelation [user_id#99613, anime_id#99614, rating#99615], StorageLevel(disk, memory, 1 replicas)
+                                 +- *(1) Filter ((isnotnull(rating#99615) AND (rating#99615 >= 1.0)) AND (rating#99615 <= 10.0))
+                                    +- *(1) ColumnarToRow
+                                       +- FileScan parquet [user_id#99613,anime_id#99614,rating#99615] Batched: true, DataFilters: [isnotnull(rating#99615), (rating#99615 >= 1.0), (rating#99615 <= 10.0)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/kaggle/working/animespark_v3/full/data/ratings_raw], PartitionFilters: [], PushedFilters: [IsNotNull(rating), GreaterThanOrEqual(rating,1.0), LessThanOrEqual(rating,10.0)], ReadSchema: struct<user_id:int,anime_id:int,rating:double>
++- == Initial Plan ==
+   HashAggregate(keys=[anime_id#99614], functions=[count(1), avg(rating#99615)], output=[anime_id#99614, n#99714L, mean#99715])
+   +- Exchange hashpartitioning(anime_id#99614, 64), ENSURE_REQUIREMENTS, [plan_id=464383]
+      +- HashAggregate(keys=[anime_id#99614], functions=[partial_count(1), partial_avg(rating#99615)], output=[anime_id#99614, count#99769L, sum#99770, count#99771L])
+         +- InMemoryTableScan [anime_id#99614, rating#99615]
+               +- InMemoryRelation [user_id#99613, anime_id#99614, rating#99615], StorageLevel(disk, memory, 1 replicas)
+                     +- *(1) Filter ((isnotnull(rating#99615) AND (rating#99615 >= 1.0)) AND (rating#99615 <= 10.0))
+                        +- *(1) ColumnarToRow
+                           +- FileScan parquet [user_id#99613,anime_id#99614,rating#99615] Batched: true, DataFilters: [isnotnull(rating#99615), (rating#99615 >= 1.0), (rating#99615 <= 10.0)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/kaggle/working/animespark_v3/full/data/ratings_raw], PartitionFilters: [], PushedFilters: [IsNotNull(rating), GreaterThanOrEqual(rating,1.0), LessThanOrEqual(rating,10.0)], ReadSchema: struct<user_id:int,anime_id:int,rating:double>
